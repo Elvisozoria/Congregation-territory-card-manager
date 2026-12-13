@@ -5,6 +5,18 @@ versionado semántico. Cada PR contra `main` añade su entrada bajo un nuevo
 encabezado de versión. Se despliega a GitHub Pages y Firebase Hosting en cada
 merge.
 
+## [2.6.1] - 2026-12-13
+
+### Security
+
+- Dependencias actualizadas para cerrar las alertas de Dependabot. App:
+  `firebase` 12.13 → 12.19, `vite` 8.0.14 → 8.4.2 y transitivas
+  (`websocket-driver` 0.8.3, `protobufjs` 7.6.6, `postcss` 8.5.35,
+  `source-map-js` 1.3.0); `@grpc/grpc-js` forzado a 1.13.x con `overrides`
+  porque Firestore lo fija en 1.9. Notificador (`scripts/`): `websocket-driver`,
+  `@grpc/grpc-js` 1.14.7, `protobufjs`, `fast-xml-parser` 5.12.1 y
+  `@fastify/busboy` 3.2.7. Sin cambios visibles.
+
 ## [2.6.0] - 2026-09-15
 
 ### Added
